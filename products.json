@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Smartphone",
+    "price": 699,
+    "image": "https://placehold.co/600x400"
+  },
+  { "name": "Laptop", "price": 1299, "image": "https://placehold.co/600x400" },
+  {
+    "name": "Headphones",
+    "price": 199,
+    "image": "https://placehold.co/600x400"
+  },
+  {
+    "name": "Smartwatch",
+    "price": 299,
+    "image": "https://placehold.co/600x400"
+  },
+  { "name": "Tablet", "price": 499, "image": "https://placehold.co/600x400" },
+  { "name": "Camera1", "price": 899, "image": "https://placehold.co/600x400" },
+  { "name": "Camera2", "price": 899, "image": "https://placehold.co/600x400" },
+  { "name": "Camera3", "price": 899, "image": "https://placehold.co/600x400" },
+  { "name": "Camera4", "price": 899, "image": "https://placehold.co/600x400" },
+  { "name": "Camera5", "price": 899, "image": "https://placehold.co/600x400" },
+  { "name": "Camera6", "price": 899, "image": "https://placehold.co/600x400" },
+  { "name": "Camera7", "price": 899, "image": "https://placehold.co/600x400" },
+  { "name": "Camera8", "price": 899, "image": "https://placehold.co/600x400" }
+]
